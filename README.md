@@ -22,5 +22,5 @@ A Python-based cybersecurity project that detects ransomware-like behaviour thro
 Under development.
 
 ## Team
-- Neethu
-- Shalu
+- Puneetha Kuntrapaku
+- Shalini Kuntrapakam
